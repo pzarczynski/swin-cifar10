@@ -1,0 +1,10 @@
+chex
+dm_pix
+flax
+h5py
+jax
+matplotlib
+numpy
+optax
+scikit_learn
+seaborn
